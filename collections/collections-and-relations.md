@@ -36,7 +36,6 @@ The Feedback Collection Management System stores everything in **5 collections**
 - Line-end symbols are the counts: `||` exactly one, `o|` zero or one, `|{` one or more, `o{` zero or more.
 - `PK` = primary key (`_id`), `FK` = holds a reference, `UK` = unique index.
 
-To edit the diagram, paste the code below into https://mermaid.live. GitHub, IntelliJ and VS Code (with a Mermaid preview extension) also draw it directly.
 
 ```mermaid
 erDiagram
